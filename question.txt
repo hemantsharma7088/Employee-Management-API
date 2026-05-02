@@ -1,0 +1,26 @@
+Question 5: Employee Management API
+Task:
+Create Employee CRUD APIs using Express and MongoDB.
+Employee Schema:
+{
+name: String,
+department: String,
+salary: Number
+}
+
+APIs:
+● POST /employees
+● GET /employees
+● GET /employees/:id
+
+● PUT /employees/:id
+● DELETE /employees/:id
+Constraints:
+● All fields required
+● Salary must be greater than 0
+● Proper validation and error handling
+Bonus:
+Create API:
+GET /employees/high-salary
+
+Return employees having salary greater than 50000.
